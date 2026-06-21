@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 計測の出力（記録は各自の手元に。テンプレートは残す）
+data/trials.csv
+data/timeseries.csv
+data/baseline.json
+data/plot.png
+data/*.png
+!data/baseline.template.json

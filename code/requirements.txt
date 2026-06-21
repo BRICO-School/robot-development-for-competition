@@ -1,0 +1,5 @@
+# ハブ側（measure_*.py, check_env.py）と PC側（record.py 等）で使う
+pybricks
+pybricksdev
+# PC側の作図（plot.py）だけで使う
+matplotlib
